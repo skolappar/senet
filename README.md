@@ -1,10 +1,18 @@
 # Senet
 
-**Senet**, brädspelet från det gamla Egypten — i serien *Världens spel* på skolappar.org. De riktiga reglerna
-har inte bevarats; appen spelar en rekonstruktion efter Timothy Kendall (1978) och R. C. Bell, förenklad för
-barn, och säger det. Lär dig steg för steg, spela mot Kotten (Snäll, Klurig, Mästare) eller två på samma skärm.
+Senet spelades i Egypten redan för omkring 5 000 år sedan. Kasta fyra pinnar, flytta dina pjäser längs de trettio rutorna, byt plats med Kotten och akta dig för vattnet. Lär dig steg för steg. Svenska, för åk 1–6, fungerar offline.
 
-Adress när den publiceras: `https://senet.skolappar.org/`.
+![Senet](https://www.skolappar.org/images/dbdc44c05bdb38beb1dffa010741d837.png)
+
+**Spela:** https://senet.skolappar.org · **På Skolappar:** [skolappar.org/app/senet](https://www.skolappar.org/app/senet) · öppen källkod (MIT)
+
+## Läroplanen
+
+Senet är gjord efter svensk läroplan (Lgr22) men är ännu inte kopplad till ett visst centralt innehåll på Skolappar.
+
+## Om Skolappar
+
+Senet är en av apparna på [Skolappar](https://www.skolappar.org) – enkla pedagogiska appar som föräldrar bygger för att göra lärande tillgängligt för alla barn. Apparna följer svensk läroplan (Lgr22), är gratis att använda och är öppen källkod. Senet körs på [Shipholm](https://shipholm.com), som driftar appar på servrar i EU.
 
 ## Regler (så som appen spelar dem)
 
@@ -49,3 +57,13 @@ Inga beroenden, inget byggsteg, inga anrop utanför appen när den körs. Inga r
 Texten, reglerna och koden skrevs med AI när spelet byggdes och ligger färdiga i appen. Kotten är vanlig
 programkod i webbläsaren, inte en AI-tjänst. Inget skickas till någon AI när barnet spelar, inget barns data
 lämnar enheten och barnet kan därför aldrig få ett oväntat svar.
+
+## Bygg en egen app
+
+Koppla din AI-agent (Claude, ChatGPT, Cursor med flera) till `https://www.skolappar.org/mcp`. Agenten får byggguiden, färdiga startmallar, maskoten Kotten och kontrollerna, och den skickar in den färdiga appen för granskning.
+
+Appen kan publiceras var som helst med en publik https-adress. [Shipholm](https://shipholm.com) är gjort för det: agenten publicerar i ett steg, varje push till `main` blir en ny version och appen körs i Europa.
+
+## Licens
+
+Koden är öppen källkod under MIT-licensen – se [LICENSE](LICENSE).
